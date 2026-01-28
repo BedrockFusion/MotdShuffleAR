@@ -1,0 +1,5 @@
+name: MotdShuffle
+version: 1.0.0
+aquarelay: 1.0.0
+author: hazeld
+main: bedrockfusion\motdshuffle\Loader

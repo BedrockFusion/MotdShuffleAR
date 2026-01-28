@@ -1,0 +1,25 @@
+{
+  "name": "bedrockfusion/motdshuffle",
+  "description": "MotdShuffle plugin for @AquaRelay",
+  "minimum-stability": "dev",
+  "license": "unlicense",
+  "require": {
+    "aquarelay/aquarelay": "dev-master"
+  },
+
+  "autoload": {
+    "psr-4": {
+      "bedrockfusion\\motdshuffle\\": "src/bedrockfusion/motdshuffle"
+    }
+  },
+  "repositories": [
+    {
+      "type": "vcs",
+      "url": "https://github.com/AquaRelay/AquaRelay"
+    },
+    {
+      "type": "vcs",
+      "url":  "https://github.com/AquaRelay/RakLibIpc"
+    }
+  ]
+}

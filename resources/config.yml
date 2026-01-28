@@ -1,0 +1,11 @@
+settings:
+  delay: 30 # seconds
+  prefix: "[YourServer]" # Prefix for the MOTD. Can be added with {PREFIX} key
+
+# KEYS
+  # {PREFIX} => Value of the settings.prefix
+  messages:
+    - "&aMotd1 - HELLO"
+    - "{PREFIX} - HELLO.."
+    - "&cMotd2 - HELLO?"
+    - "&dMotd3 - STOP."
